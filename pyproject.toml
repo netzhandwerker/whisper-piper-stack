@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "whisper-piper-stack"
+version = "1.0.0"
+description = "On-device STT + cloud LLM + on-device TTS reference stack"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Daniel Wesseling", email = "daniel@netzhandwerker.de"}]
+dependencies = [
+    "sounddevice>=0.4.6",
+    "numpy>=1.24.0",
+    "pyyaml>=6.0",
+    "scipy>=1.10.0",
+]
+
+[project.optional-dependencies]
+piper = ["piper-tts>=1.2.0"]
+all = ["piper-tts>=1.2.0", "anthropic>=0.39.0"]
+
+[project.urls]
+Homepage = "https://github.com/netzhandwerker/whisper-piper-stack"
+Issues = "https://github.com/netzhandwerker/whisper-piper-stack/issues"

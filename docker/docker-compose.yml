@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  whisper-piper:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    environment:
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+    devices:
+      - /dev/snd:/dev/snd          # microphone + speaker on Linux
+    volumes:
+      - ../voices:/app/voices       # Piper voices

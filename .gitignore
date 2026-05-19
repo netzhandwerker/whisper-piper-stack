@@ -1,0 +1,15 @@
+*.pyc
+__pycache__/
+.venv/
+.env
+*.egg-info/
+dist/
+build/
+models/
+voices/
+*.wav
+*.mp3
+*.onnx
+*.bin
+*.gguf
+.pytest_cache/
